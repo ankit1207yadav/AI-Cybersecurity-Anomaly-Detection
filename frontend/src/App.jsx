@@ -7,7 +7,7 @@ import AttackTimeline from './components/AttackTimeline';
 import ExplainabilityCharts from './components/ExplainabilityCharts';
 import SystemMetrics from './components/SystemMetrics';
 
-const API_BASE = 'http://localhost:8000';
+const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
 export default function App() {
   const [logs, setLogs] = useState([]);
