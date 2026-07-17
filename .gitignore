@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+*.joblib
+*.pth
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Database
+logs.db
+logs.db-journal
+logs.db-wal
+logs.db-shm
+
+# OS
+.DS_Store
+Thumbs.db
